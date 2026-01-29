@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Data files
+data/*.csv
+
+# Results / models (optional)
+results/
+models/
+
+# OS
+.DS_Store

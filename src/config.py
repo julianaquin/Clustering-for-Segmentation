@@ -1,0 +1,9 @@
+RANDOM_STATE = 42
+
+TDIF_MAX_FEATURES = 300
+SVD_N_COMPONENTS = 20
+
+K_RANGE= range(2, 11)
+
+MODELS_DIR = "models/"
+RESULTS_DIR = "results/"
