@@ -1,4 +1,4 @@
-Clustering for Segmentation (Airbnb, Retail, Wine):
+# Clustering for Segmentation (Airbnb, Retail, Wine):
 
 This project analizes clustering techniques for segmentation using different real datasets.
 Two main algorithms are compared:
@@ -9,15 +9,18 @@ Two main algorithms are compared:
 
 The goal is to understand how different clustering approaches behave depending on the data and the segmentation objective.
 
-Datasets:
+## Datasets:
 
--Airbnb Listings – market segmentation of listings
+-Airbnb Listings – market segmentation of listings download in:
+https://insideairbnb.com/get-the-data/ 
+
+it's the `listings.csv.gz` , I chose the one in Paris.
 
 -Online Retail (UK) – customer segmentation using RFM features
 
 -Wine Dataset – wine segmentation
 
-Methods:
+## Methods:
 
 Numerical features are standardized
 
@@ -28,9 +31,9 @@ KMeans is evaluated using only silhouette score
 GMM is evaluated using BIC and silhouette score
 
 
-From the project root just run:
+## From the project root just run:
 
-python main.py
+`python main.py`
 
 
 Notes:
